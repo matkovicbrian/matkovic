@@ -1,0 +1,5 @@
+event_id,book,player,market,selection,line,price,away_team,home_team
+401000008,DemoBook,Player A,player_points,Over,17.5,-110,Miami (OH),SMU
+401000008,DemoBook,Player A,player_points,Under,17.5,-110,Miami (OH),SMU
+401000008,DemoBook,Player B,player_assists,Over,5.5,-105,Miami (OH),SMU
+401000008,DemoBook,Player B,player_assists,Under,5.5,-115,Miami (OH),SMU

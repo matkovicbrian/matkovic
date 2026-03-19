@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: march-madness-betting-system-v2
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: ./start.sh
+    plan: free
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12
+      - key: THE_ODDS_API_KEY
+        sync: false

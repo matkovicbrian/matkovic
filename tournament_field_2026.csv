@@ -1,0 +1,69 @@
+region,seed,team,conference,record,overall_seed,berth_type,first_four_group,wins,losses,win_pct
+East,1,Duke,ACC,32-2,1,Automatic,,32,2,0.9411764705882353
+East,2,UConn,Big East,29-5,6,At Large,,29,5,0.8529411764705882
+East,3,Michigan State,Big Ten,25-7,9,At Large,,25,7,0.78125
+East,4,Kansas,Big 12,23-10,15,At Large,,23,10,0.696969696969697
+East,5,St. John's,Big East,28-6,18,Automatic,,28,6,0.8235294117647058
+East,6,Louisville,ACC,23-10,23,At Large,,23,10,0.696969696969697
+East,7,UCLA,Big Ten,23-11,28,At Large,,23,11,0.6764705882352942
+East,8,Ohio State,Big Ten,21-12,31,At Large,,21,12,0.6363636363636364
+East,9,TCU,Big 12,22-11,34,At Large,,22,11,0.6666666666666666
+East,10,UCF,Big 12,21-11,38,At Large,,21,11,0.65625
+East,11,South Florida,American,25-8,46,Automatic,,25,8,0.7575757575757576
+East,12,Northern Iowa,Missouri Valley,23-12,49,Automatic,,23,12,0.6571428571428571
+East,13,California Baptist,WAC,25-8,51,Automatic,,25,8,0.7575757575757576
+East,14,North Dakota State,Summit,27-7,55,Automatic,,27,7,0.7941176470588235
+East,15,Furman,Southern,22-12,61,Automatic,,22,12,0.6470588235294118
+East,16,Siena,MAAC,23-11,63,Automatic,,23,11,0.6764705882352942
+West,1,Arizona,Big 12,32-2,2,Automatic,,32,2,0.9411764705882353
+West,2,Purdue,Big Ten,27-8,8,Automatic,,27,8,0.7714285714285715
+West,3,Gonzaga,WCC,30-3,11,Automatic,,30,3,0.9090909090909091
+West,4,Arkansas,SEC,26-8,16,Automatic,,26,8,0.7647058823529411
+West,5,Wisconsin,Big Ten,24-10,20,At Large,,24,10,0.7058823529411765
+West,6,BYU,Big 12,23-11,24,At Large,,23,11,0.6764705882352942
+West,7,Miami (FL),ACC,25-8,27,At Large,,25,8,0.7575757575757576
+West,8,Villanova,Big East,24-8,30,At Large,,24,8,0.75
+West,9,Utah State,Mountain West,28-6,33,Automatic,,28,6,0.8235294117647058
+West,10,Missouri,SEC,20-12,39,At Large,,20,12,0.625
+West,11,NC State,ACC,20-13,41,At Large,west_11,20,13,0.6060606060606061
+West,11,Texas,SEC,18-14,42,At Large,west_11,18,14,0.5625
+West,12,High Point,Big South,30-4,50,Automatic,,30,4,0.8823529411764706
+West,13,Hawaii,Big West,24-8,54,Automatic,,24,8,0.75
+West,14,Kennesaw State,C-USA,21-13,58,Automatic,,21,13,0.6176470588235294
+West,15,Queens,ASUN,21-13,62,Automatic,,21,13,0.6176470588235294
+West,16,LIU,NEC,24-10,64,Automatic,,24,10,0.7058823529411765
+South,1,Florida,SEC,26-7,4,At Large,,26,7,0.7878787878787878
+South,2,Houston,Big 12,28-6,5,At Large,,28,6,0.8235294117647058
+South,3,Illinois,Big Ten,24-7,10,At Large,,24,7,0.7741935483870968
+South,4,Nebraska,Big Ten,26-6,13,At Large,,26,6,0.8125
+South,5,Vanderbilt,SEC,26-8,17,At Large,,26,8,0.7647058823529411
+South,6,North Carolina,ACC,24-8,22,At Large,,24,8,0.75
+South,7,Saint Mary's,WCC,27-5,26,At Large,,27,5,0.84375
+South,8,Clemson,ACC,24-10,29,At Large,,24,10,0.7058823529411765
+South,9,Iowa,Big Ten,21-12,36,At Large,,21,12,0.6363636363636364
+South,10,Texas A&M,SEC,21-11,40,At Large,,21,11,0.65625
+South,11,VCU,Atlantic 10,27-7,45,Automatic,,27,7,0.7941176470588235
+South,12,McNeese,Southland,28-5,47,Automatic,,28,5,0.8484848484848485
+South,13,Troy,Sun Belt,22-11,53,Automatic,,22,11,0.6666666666666666
+South,14,Penn,Ivy,18-11,56,Automatic,,18,11,0.6206896551724138
+South,15,Idaho,Big Sky,21-14,60,Automatic,,21,14,0.6
+South,16,Lehigh,Patriot,18-16,67,Automatic,south_16,18,16,0.5294117647058824
+South,16,Prairie View A&M,SWAC,18-17,68,Automatic,south_16,18,17,0.5142857142857142
+Midwest,1,Michigan,Big Ten,31-3,3,At Large,,31,3,0.9117647058823529
+Midwest,2,Iowa State,Big 12,27-7,7,At Large,,27,7,0.7941176470588235
+Midwest,3,Virginia,ACC,29-5,12,At Large,,29,5,0.8529411764705882
+Midwest,4,Alabama,SEC,23-9,14,At Large,,23,9,0.71875
+Midwest,5,Texas Tech,Big 12,22-10,19,At Large,,22,10,0.6875
+Midwest,6,Tennessee,SEC,22-11,21,At Large,,22,11,0.6666666666666666
+Midwest,7,Kentucky,SEC,21-13,25,At Large,,21,13,0.6176470588235294
+Midwest,8,Georgia,SEC,22-10,32,At Large,,22,10,0.6875
+Midwest,9,Saint Louis,Atlantic 10,28-5,35,At Large,,28,5,0.8484848484848485
+Midwest,10,Santa Clara,WCC,26-8,37,At Large,,26,8,0.7647058823529411
+Midwest,11,SMU,ACC,20-13,43,At Large,midwest_11,20,13,0.6060606060606061
+Midwest,11,Miami (OH),MAC,31-1,44,At Large,midwest_11,31,1,0.96875
+Midwest,12,Akron,MAC,29-5,48,Automatic,,29,5,0.8529411764705882
+Midwest,13,Hofstra,CAA,24-10,52,Automatic,,24,10,0.7058823529411765
+Midwest,14,Wright State,Horizon,23-11,57,Automatic,,23,11,0.6764705882352942
+Midwest,15,Tennessee State,Ohio Valley,23-9,59,Automatic,,23,9,0.71875
+Midwest,16,Howard,MEAC,23-10,65,Automatic,midwest_16,23,10,0.696969696969697
+Midwest,16,UMBC,America East,24-8,66,Automatic,midwest_16,24,8,0.75
